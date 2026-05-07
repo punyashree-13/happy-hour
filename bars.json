@@ -1,0 +1,200 @@
+[
+  {
+    "id": "the-foundry",
+    "name": "The Foundry",
+    "category": "cocktail",
+    "neighborhood": "Downtown",
+    "address": "123 Main St",
+    "lat": 40.7150,
+    "lng": -74.0050,
+    "website": "https://example.com/foundry",
+    "happyHours": [
+      {
+        "days": [1, 2, 3, 4, 5],
+        "start": "16:00",
+        "end": "19:00",
+        "deals": ["$5 wells", "$3 drafts", "Half-off apps"]
+      }
+    ]
+  },
+  {
+    "id": "moonlit-tavern",
+    "name": "Moonlit Tavern",
+    "category": "lounge",
+    "neighborhood": "Downtown",
+    "address": "456 Oak Ave",
+    "lat": 40.7100,
+    "lng": -74.0080,
+    "website": "https://example.com/moonlit",
+    "happyHours": [
+      {
+        "days": [4, 5],
+        "start": "22:00",
+        "end": "01:00",
+        "deals": ["$4 shots", "$6 cocktails"]
+      },
+      {
+        "days": [1, 2, 3, 4, 5],
+        "start": "17:00",
+        "end": "19:00",
+        "deals": ["$2 off all beer"]
+      }
+    ]
+  },
+  {
+    "id": "back-porch",
+    "name": "Back Porch BBQ & Bar",
+    "category": "gastropub",
+    "neighborhood": "Riverside",
+    "address": "789 River Rd",
+    "lat": 40.7200,
+    "lng": -74.0100,
+    "website": "https://example.com/backporch",
+    "happyHours": [
+      {
+        "days": [0, 1, 2, 3, 4, 5, 6],
+        "start": "15:00",
+        "end": "18:00",
+        "deals": ["$5 margaritas", "$1 oysters"]
+      }
+    ]
+  },
+  {
+    "id": "olive-bar",
+    "name": "The Olive Bar",
+    "category": "wine",
+    "neighborhood": "Downtown",
+    "address": "321 Pine St",
+    "lat": 40.7140,
+    "lng": -74.0040,
+    "website": "https://example.com/olive",
+    "happyHours": [
+      {
+        "days": [2, 3, 4],
+        "start": "16:30",
+        "end": "18:30",
+        "deals": ["Half-off wine", "$8 cheese plate"]
+      }
+    ]
+  },
+  {
+    "id": "brunch-club",
+    "name": "Brunch Club",
+    "category": "brunch",
+    "neighborhood": "Eastside",
+    "address": "55 Cafe Ln",
+    "lat": 40.7080,
+    "lng": -74.0090,
+    "website": "https://example.com/brunch",
+    "happyHours": [
+      {
+        "days": [0, 6],
+        "start": "11:00",
+        "end": "14:00",
+        "deals": ["$8 mimosas", "$10 bottomless coffee"]
+      }
+    ]
+  },
+  {
+    "id": "neon-lounge",
+    "name": "Neon Lounge",
+    "category": "music",
+    "neighborhood": "Eastside",
+    "address": "200 Bright Blvd",
+    "lat": 40.7180,
+    "lng": -74.0070,
+    "website": "https://example.com/neon",
+    "happyHours": [
+      {
+        "days": [3, 4, 5, 6],
+        "start": "21:00",
+        "end": "23:00",
+        "deals": ["$6 specialty cocktails"]
+      }
+    ]
+  },
+  {
+    "id": "corner-pub",
+    "name": "The Corner Pub",
+    "category": "beer",
+    "neighborhood": "Riverside",
+    "address": "10 Corner St",
+    "lat": 40.7115,
+    "lng": -74.0050,
+    "website": "https://example.com/corner",
+    "happyHours": [
+      {
+        "days": [1, 2, 3, 4, 5],
+        "start": "16:00",
+        "end": "18:00",
+        "deals": ["$3 pints", "Free popcorn"]
+      },
+      {
+        "days": [5, 6],
+        "start": "23:00",
+        "end": "01:30",
+        "deals": ["$5 shot-and-a-beer"]
+      }
+    ]
+  },
+  {
+    "id": "library-bar",
+    "name": "The Library",
+    "category": "cocktail",
+    "neighborhood": "Downtown",
+    "address": "888 Reading Rd",
+    "lat": 40.7160,
+    "lng": -74.0030,
+    "website": "https://example.com/library",
+    "happyHours": [
+      {
+        "days": [1, 2, 3, 4, 5],
+        "start": "17:00",
+        "end": "19:00",
+        "deals": ["$7 craft cocktails", "Half-off small plates"]
+      }
+    ]
+  },
+  {
+    "id": "rooftop-vista",
+    "name": "Rooftop Vista",
+    "category": "rooftop",
+    "neighborhood": "Eastside",
+    "address": "1500 Skyline Dr",
+    "lat": 40.7220,
+    "lng": -74.0020,
+    "website": "https://example.com/vista",
+    "happyHours": [
+      {
+        "days": [3, 4, 5, 6, 0],
+        "start": "16:00",
+        "end": "19:00",
+        "deals": ["$8 frosé", "$5 small bites"]
+      }
+    ]
+  },
+  {
+    "id": "thirsty-thursdays",
+    "name": "Thirsty Thursdays",
+    "category": "sports",
+    "neighborhood": "Riverside",
+    "address": "42 Stadium Way",
+    "lat": 40.7090,
+    "lng": -74.0035,
+    "website": "https://example.com/thirsty",
+    "happyHours": [
+      {
+        "days": [4],
+        "start": "16:00",
+        "end": "20:00",
+        "deals": ["$2 wells", "$4 wings"]
+      },
+      {
+        "days": [0, 6],
+        "start": "12:00",
+        "end": "16:00",
+        "deals": ["$10 buckets (4 beers)"]
+      }
+    ]
+  }
+]

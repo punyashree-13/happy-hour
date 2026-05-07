@@ -1,0 +1,7 @@
+# Claude Code internal tooling — not needed in the repo
+.claude/
+
+# Common junk files
+*.log
+Thumbs.db
+.DS_Store

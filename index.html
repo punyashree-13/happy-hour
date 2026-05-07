@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Happy Hour Right Now</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="clock" id="clock" aria-label="Current time">--:--:--</div>
+
+    <div class="top-row">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">🔎</span>
+        <input
+          id="search"
+          type="search"
+          class="search-input"
+          placeholder="search bar name..."
+          aria-label="Search bars by name"
+        />
+      </div>
+
+      <details class="location-picker" id="location-picker">
+        <summary class="location-button" id="location-button">
+          <span class="loc-pin" aria-hidden="true">📍</span>
+          <span id="location-label">Choose a location</span>
+          <span class="caret" aria-hidden="true">▾</span>
+        </summary>
+        <div class="location-panel" role="dialog" aria-label="Set location">
+          <button type="button" id="use-current" class="loc-action">
+            Use current location
+          </button>
+          <div class="loc-divider"><span>or</span></div>
+          <form id="manual-form" class="manual-form">
+            <input
+              id="manual-input"
+              type="text"
+              placeholder="Enter address or city…"
+              aria-label="Address or city"
+            />
+            <button type="submit" class="loc-submit">Set</button>
+          </form>
+          <p class="location-status" id="location-status"></p>
+        </div>
+      </details>
+    </div>
+
+    <nav class="filter-bar" id="filter-bar" aria-label="Filter by time">
+      <!-- pills are injected by app.js -->
+    </nav>
+  </div>
+</header>
+
+<main class="place-list-container">
+  <ul id="place-list" class="place-list" aria-live="polite"></ul>
+
+  <div id="empty-state" class="empty-state" hidden>
+    <p class="empty-msg">No happy hours match.</p>
+  </div>
+
+  <p class="footer-note">
+    <span id="last-updated">Updated --:--</span>
+    <span class="sep">·</span>
+    <span class="muted">refreshes every minute</span>
+    <span class="sep">·</span>
+    <span class="muted tiny">try <code>?now=2026-05-07T17:30</code> to time-travel</span>
+  </p>
+</main>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
